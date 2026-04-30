@@ -1,0 +1,8 @@
+# 抖音使用追踪器 - Python后端
+
+flask>=2.3.0
+flask-sqlalchemy>=3.0.0
+flask-cors>=4.0.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+pillow>=9.5.0
